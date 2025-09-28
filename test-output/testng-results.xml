@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="0" failed="1" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-09-27T11:18:33 EDT" name="Default suite" finished-at="2025-09-27T11:41:14 EDT" duration-ms="1361383">
+    <groups>
+      <group name="cucumber">
+        <method signature="AbstractTestNGCucumberTests.runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runner.TestRunner@3fc2959f]" name="runScenario" class="io.cucumber.testng.AbstractTestNGCucumberTests"/>
+      </group> <!-- cucumber -->
+    </groups>
+    <test started-at="2025-09-27T11:18:33 EDT" name="Default test" finished-at="2025-09-27T11:41:14 EDT" duration-ms="1361383">
+      <class name="runner.TestRunner">
+        <test-method is-config="true" signature="setUpClass(org.testng.ITestContext)[pri:0, instance:runner.TestRunner@3fc2959f]" started-at="2025-09-27T11:18:33 EDT" name="setUpClass" finished-at="2025-09-27T11:18:33 EDT" duration-ms="502" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[org.testng.TestRunner@8cd2bb5]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUpClass -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runner.TestRunner@3fc2959f]" started-at="2025-09-27T11:18:33 EDT" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-09-27T11:41:14 EDT" duration-ms="1360742" status="FAIL">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Open the Following list and pick the latest user"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Launch Instagram app"]]>
+              </value>
+            </param>
+          </params>
+          <exception class="org.openqa.selenium.TimeoutException">
+            <message>
+              <![CDATA[Expected condition failed: waiting for visibility of element located by By.xpath: //*[contains(@label,'Message') or contains(@name,'follow-button')] (tried for 12 second(s) with 500 milliseconds interval)
+Build info: version: '4.23.0', revision: '4df0a231af'
+System info: os.name: 'Mac OS X', os.arch: 'x86_64', os.version: '15.5', java.version: '21.0.8'
+Driver info: io.appium.java_client.ios.IOSDriver
+Capabilities {appium:automationName: XCUITest, appium:bundleId: com.burbn.instagram, appium:databaseEnabled: false, appium:deviceName: iPhone, appium:fullReset: false, appium:javascriptEnabled: true, appium:locationContextEnabled: false, appium:networkConnectionEnabled: false, appium:noReset: true, appium:platformVersion: 17.5, appium:takesScreenshot: true, appium:udid: 00008120-001C25943AE0C01E, appium:unlockKey: 87704808, appium:unlockType: passcode, appium:webStorageEnabled: false, platformName: IOS}
+Session ID: ada8d3b8-b4d7-475a-91bd-30b6a94a6d8d]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of element located by By.xpath: //*[contains(@label,'Message') or contains(@name,'follow-button')] (tried for 12 second(s) with 500 milliseconds interval)
+Build info: version: '4.23.0', revision: '4df0a231af'
+System info: os.name: 'Mac OS X', os.arch: 'x86_64', os.version: '15.5', java.version: '21.0.8'
+Driver info: io.appium.java_client.ios.IOSDriver
+Capabilities {appium:automationName: XCUITest, appium:bundleId: com.burbn.instagram, appium:databaseEnabled: false, appium:deviceName: iPhone, appium:fullReset: false, appium:javascriptEnabled: true, appium:locationContextEnabled: false, appium:networkConnectionEnabled: false, appium:noReset: true, appium:platformVersion: 17.5, appium:takesScreenshot: true, appium:udid: 00008120-001C25943AE0C01E, appium:unlockKey: 87704808, appium:unlockType: passcode, appium:webStorageEnabled: false, platformName: IOS}
+Session ID: ada8d3b8-b4d7-475a-91bd-30b6a94a6d8d
+at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
+at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228)
+at tests.IgSteps.openRandomUser(IgSteps.java:100)
+at tests.IgSteps.unfollowUsers(IgSteps.java:208)
+at stepDefinitions.IgStepsDefintions.i_unfollow_exactly_users(IgStepsDefintions.java:43)
+at ✽.I unfollow exactly 150 users who don’t follow me back by scrolling down 7 times(file:///Users/frezerkidane/eclipse-workspace/IG-automation/src/test/resources/features/ig.feature:22)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.TimeoutException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method is-config="true" signature="tearDownClass()[pri:0, instance:runner.TestRunner@3fc2959f]" started-at="2025-09-27T11:41:14 EDT" name="tearDownClass" finished-at="2025-09-27T11:41:14 EDT" duration-ms="47" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDownClass -->
+      </class> <!-- runner.TestRunner -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>

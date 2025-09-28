@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="0" failed="1" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-09-20T00:41:06 EDT" name="Surefire suite" finished-at="2025-09-20T00:41:10 EDT" duration-ms="4375">
+    <groups>
+      <group name="cucumber">
+        <method signature="AbstractTestNGCucumberTests.runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runner.TestRunner@60d8c9b7]" name="runScenario" class="io.cucumber.testng.AbstractTestNGCucumberTests"/>
+      </group> <!-- cucumber -->
+    </groups>
+    <test started-at="2025-09-20T00:41:06 EDT" name="Surefire test" finished-at="2025-09-20T00:41:10 EDT" duration-ms="4375">
+      <class name="runner.TestRunner">
+        <test-method is-config="true" signature="setUpClass(org.testng.ITestContext)[pri:0, instance:runner.TestRunner@60d8c9b7]" started-at="2025-09-20T00:41:06 EDT" name="setUpClass" finished-at="2025-09-20T00:41:06 EDT" duration-ms="483" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[org.testng.TestRunner@43effd89]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUpClass -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runner.TestRunner@60d8c9b7]" started-at="2025-09-20T00:41:06 EDT" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-09-20T00:41:10 EDT" duration-ms="3811" status="FAIL">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Launch Safari and open Google"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Open Safari browser"]]>
+              </value>
+            </param>
+          </params>
+          <exception class="org.openqa.selenium.UnsupportedCommandException">
+            <message>
+              <![CDATA[Unhandled endpoint: /session/525E383D-864C-4C89-9DCB-E06DC356D54C/title -- http://127.0.0.1:8100/ with parameters {
+    wildcards =     (
+        "session/525E383D-864C-4C89-9DCB-E06DC356D54C/title"
+    );
+}
+Build info: version: '4.23.0', revision: '4df0a231af'
+System info: os.name: 'Mac OS X', os.arch: 'x86_64', os.version: '15.5', java.version: '21.0.8'
+Driver info: io.appium.java_client.ios.IOSDriver
+Command: [0ca082ee-8440-413a-a506-04028619e376, getTitle {}]
+Capabilities {appium:automationName: XCUITest, appium:bundleId: com.hoopladigital.hoopla, appium:databaseEnabled: false, appium:deviceName: iPhone, appium:javascriptEnabled: true, appium:locationContextEnabled: false, appium:networkConnectionEnabled: false, appium:platformVersion: 17.5, appium:takesScreenshot: true, appium:udid: 00008120-001C25943AE0C01E, appium:webStorageEnabled: false, platformName: IOS}
+Session ID: 0ca082ee-8440-413a-a506-04028619e376]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.UnsupportedCommandException: Unhandled endpoint: /session/525E383D-864C-4C89-9DCB-E06DC356D54C/title -- http://127.0.0.1:8100/ with parameters {
+    wildcards =     (
+        "session/525E383D-864C-4C89-9DCB-E06DC356D54C/title"
+    );
+}
+Build info: version: '4.23.0', revision: '4df0a231af'
+System info: os.name: 'Mac OS X', os.arch: 'x86_64', os.version: '15.5', java.version: '21.0.8'
+Driver info: io.appium.java_client.ios.IOSDriver
+Command: [0ca082ee-8440-413a-a506-04028619e376, getTitle {}]
+Capabilities {appium:automationName: XCUITest, appium:bundleId: com.hoopladigital.hoopla, appium:databaseEnabled: false, appium:deviceName: iPhone, appium:javascriptEnabled: true, appium:locationContextEnabled: false, appium:networkConnectionEnabled: false, appium:platformVersion: 17.5, appium:takesScreenshot: true, appium:udid: 00008120-001C25943AE0C01E, appium:webStorageEnabled: false, platformName: IOS}
+Session ID: 0ca082ee-8440-413a-a506-04028619e376
+at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
+at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)
+at io.appium.java_client.remote.AppiumCommandExecutor.execute(AppiumCommandExecutor.java:237)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:527)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:600)
+at io.appium.java_client.AppiumDriver.execute(AppiumDriver.java:307)
+at org.openqa.selenium.remote.RemoteWebDriver.getTitle(RemoteWebDriver.java:307)
+at stepDefinitions.SafariSteps.i_should_see_the_page_title(SafariSteps.java:21)
+at ✽.I should see the page title(file:///Users/frezerkidane/eclipse-workspace/hoopla-automation/src/test/resources/features/safari.feature:5)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.UnsupportedCommandException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method is-config="true" signature="tearDownClass()[pri:0, instance:runner.TestRunner@60d8c9b7]" started-at="2025-09-20T00:41:10 EDT" name="tearDownClass" finished-at="2025-09-20T00:41:10 EDT" duration-ms="37" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDownClass -->
+      </class> <!-- runner.TestRunner -->
+    </test> <!-- Surefire test -->
+  </suite> <!-- Surefire suite -->
+</testng-results>
